@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><title>Privacy Policy — Viral Intelligence Analytics</title></head><body><main>
 <header><img src="icon.png" alt=""><h1>Privacy Policy</h1></header>
 <nav class="legal"><a href="./">Home</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></nav>
-<p class="muted">Effective date: 30 November 2026</p>
+<p class="muted">Effective date: 30 November 2026 (updated 30 November 2026: backups, AI working files, Drive reports)</p>
 <h2>1. Who uses the tool</h2>
 <p>Viral Intelligence Analytics is used by one person, the operator, for her own accounts. No other person's account is connected and no end-user account is created.</p>
 <h2>2. Data collected (read-only, official APIs)</h2>
@@ -22,11 +22,13 @@
 <p>Data is not sold, rented or shared with third parties, except the processors described above (Google Drive storage of the operator's own reports; Anthropic for AI analysis) and as required by law.</p>
 <h2>7. Retention and deletion</h2>
 <ul><li>Statistics are kept as historical snapshots while the accounts are analysed.</li>
-<li>Disconnecting an account revokes its token and deletes it locally. A single command deletes all locally stored data for an account (videos, statistics, aggregates, health records).</li>
+<li>Disconnecting an account revokes its token and deletes it locally. A single command deletes all locally stored data for an account (videos, statistics, aggregates, health records), including the copies kept in local database backups.</li>
+<li>Local database backups are rotated (the 14 most recent are kept). Compact AI-analysis working files are deleted automatically after 30 days.</li>
+<li>Reports already copied to the operator's own Google Drive remain there until the operator deletes them; the tool itself never deletes files on Google Drive.</li>
 <li>Access can also be revoked at any time from TikTok (Settings and privacy → Security → Manage app permissions) or Google (myaccount.google.com/permissions).</li></ul>
 <h2>8. Your rights</h2>
 <p>As the only data subject whose account data is processed, the operator exercises access, rectification and deletion rights directly. Requests from any other person who believes their data is involved can be submitted through the issue tracker of the repository hosting this website.</p>
 <h2>9. Changes</h2>
 <p>This policy may be updated; the effective date above will change accordingly.</p>
-<section class="fr"><h2>Résumé en français</h2><p>Données collectées en lecture seule par API officielles, pour les seuls comptes de la créatrice : statistiques de compte et de vidéos publiques (TikTok), statistiques détaillées des chaînes (YouTube) ; commentaires YouTube réduits à des agrégats anonymes. Stockage local (SQLite), jetons dans des fichiers protégés hors dépôt de code, rapports privés sur son propre Google Drive. Des résumés statistiques compacts peuvent être analysés par Claude (Anthropic) via son abonnement. Aucune vente ni partage publicitaire. Révocation et suppression complète des données d'un compte à tout moment.</p></section>
+<section class="fr"><h2>Résumé en français</h2><p>Données collectées en lecture seule par API officielles, pour les seuls comptes de la créatrice : statistiques de compte et de vidéos publiques (TikTok), statistiques détaillées des chaînes (YouTube) ; commentaires YouTube réduits à des agrégats anonymes. Stockage local (SQLite, sauvegardes tournantes), jetons dans des fichiers protégés hors dépôt de code, rapports privés sur son propre Google Drive (conservés jusqu'à suppression par elle). La purge d'un compte efface aussi ses données dans les sauvegardes ; les fichiers d'analyse IA sont effacés après 30 jours. Des résumés statistiques compacts peuvent être analysés par Claude (Anthropic) via son abonnement. Aucune vente ni partage publicitaire. Révocation et suppression complète des données d'un compte à tout moment.</p></section>
 </main></body></html>
