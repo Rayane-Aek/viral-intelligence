@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><title>Privacy Policy — Viral Intelligence Analytics</title></head><body><main>
+<header><img src="icon.png" alt=""><h1>Privacy Policy</h1></header>
+<nav class="legal"><a href="./">Home</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></nav>
+<p class="muted">Effective date: 30 November 2026</p>
+<h2>1. Who uses the tool</h2>
+<p>Viral Intelligence Analytics is used by one person, the operator, for her own accounts. No other person's account is connected and no end-user account is created.</p>
+<h2>2. Data collected (read-only, official APIs)</h2>
+<table><tr><th>Source</th><th>Data</th></tr>
+<tr><td>TikTok (Display API)</td><td>Account: open_id, display name, username, verification status, follower/following/likes/video counts. Own public videos: id, title, description, creation time, duration, share link, view/like/comment/share counts.</td></tr>
+<tr><td>YouTube (Data &amp; Analytics APIs)</td><td>Own channels' videos and statistics: visibility and processing status, views, engaged views, watch time, average view duration and percentage, subscribers gained/lost, likes, comments count, shares, traffic sources, retention curves, aggregated geography and age groups (only above platform privacy thresholds).</td></tr>
+<tr><td>YouTube comments</td><td>Only aggregate counts and common themes are kept; commenter names and full comment texts are not stored.</td></tr></table>
+<p>No passwords are collected. Metrics the APIs do not provide (for example TikTok watch time or traffic sources) are not collected.</p>
+<h2>3. Purpose</h2>
+<p>To compare the operator's videos at equal ages after publication, detect distribution problems, evaluate experiments and improve future episodes. Data is not used for advertising, profiling of other people or resale.</p>
+<h2>4. Storage and security</h2>
+<ul><li>Data is stored locally on the operator's computer in a SQLite database. OAuth tokens and client secrets are stored in separate local files readable only by the operator's user account (permissions 600), outside any source-code repository, and are never displayed in reports.</li>
+<li>OAuth uses PKCE and a state parameter; redirections stay on the local machine (127.0.0.1).</li>
+<li>Private reports are copied to the operator's own Google Drive.</li></ul>
+<h2>5. AI-assisted analysis</h2>
+<p>Compact statistical summaries (aggregated metrics, video titles, episode identifiers — never tokens, passwords or commenter identities) may be analysed with Anthropic's Claude through the operator's own Claude subscription to produce recommendations. Anthropic processes this data under its own terms and privacy policy.</p>
+<h2>6. Sharing</h2>
+<p>Data is not sold, rented or shared with third parties, except the processors described above (Google Drive storage of the operator's own reports; Anthropic for AI analysis) and as required by law.</p>
+<h2>7. Retention and deletion</h2>
+<ul><li>Statistics are kept as historical snapshots while the accounts are analysed.</li>
+<li>Disconnecting an account revokes its token and deletes it locally. A single command deletes all locally stored data for an account (videos, statistics, aggregates, health records).</li>
+<li>Access can also be revoked at any time from TikTok (Settings and privacy → Security → Manage app permissions) or Google (myaccount.google.com/permissions).</li></ul>
+<h2>8. Your rights</h2>
+<p>As the only data subject whose account data is processed, the operator exercises access, rectification and deletion rights directly. Requests from any other person who believes their data is involved can be submitted through the issue tracker of the repository hosting this website.</p>
+<h2>9. Changes</h2>
+<p>This policy may be updated; the effective date above will change accordingly.</p>
+<section class="fr"><h2>Résumé en français</h2><p>Données collectées en lecture seule par API officielles, pour les seuls comptes de la créatrice : statistiques de compte et de vidéos publiques (TikTok), statistiques détaillées des chaînes (YouTube) ; commentaires YouTube réduits à des agrégats anonymes. Stockage local (SQLite), jetons dans des fichiers protégés hors dépôt de code, rapports privés sur son propre Google Drive. Des résumés statistiques compacts peuvent être analysés par Claude (Anthropic) via son abonnement. Aucune vente ni partage publicitaire. Révocation et suppression complète des données d'un compte à tout moment.</p></section>
+</main></body></html>
